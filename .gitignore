@@ -1,0 +1,63 @@
+# ===========================================
+# SEOLINK GITIGNORE
+# ===========================================
+
+# ---- Environment ----
+.env
+.env.local
+.env.*.local
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# ---- Generated Files ----
+analysis_reports/*.md
+results/*.csv
+results/*.png
+pdf/
+generated_content/
+
+# ---- Credentials ----
+credentials.json
+*.pem
+*.key
+
+# ---- System ----
+.DS_Store
+Thumbs.db
+
+# ---- Logs ----
+*.log
+logs/
+
+# ---- Drivers ----
+chromedriver
+geckodriver
+
+# ---- IDE ----
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ---- Next.js ----
+seo-dashboard/.next/
+seo-dashboard/node_modules/
+seo-dashboard/out/
+
+# ---- Node ----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---- Database ----
+*.db
+*.sqlite
